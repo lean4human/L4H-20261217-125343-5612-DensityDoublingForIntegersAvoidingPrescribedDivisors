@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-125343-5612-DensityDoublingForIntegersAvoidingPrescribedDivisors",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a04a9c2637b2f8a08347cd177773fcf5ac9b5c3266c212f681ab933dbfaf5b4a",
+      "source": {
+        "revision": "6ccac889b56258bc4041994cf243ea57b7079f8d",
+        "path": "README.md",
+        "sha256": "99f0204eb59ce8d96272a915ab7dd993c5a8522d7fd4e6e431ccbd745c61b996",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Part I, item 27, definition of the sequence and its counting function, equation (I.27.1), printed p. 236 (PDF p. 16).",
+        "prior_credit": "Paul Erdős posed the question in the 1961 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $A$ be a nonempty finite set of positive integers. For each positive integer $x$, let $B(x)$ count the positive integers at most $x$ that are divisible by no element of $A$.\n\n$$\nB(x)=\\#\\{b\\in\\mathbb{Z}_{>0} \\mid b\\le x,\\ \\forall a\\in A,\\ a\\nmid b\\}.\n$$\n\nFor every such $A$ and every pair of positive integers $m,n$ with $m>n$ and $a\\le n$ for all $a\\in A$, must the following strict inequality hold?\n\n$$\n\\frac{B(m)}{m}<2\\,\\frac{B(n)}{n}\n$$",
+          "title": "Can the density of integers avoiding prescribed divisors double?",
+          "value": "The formal statement records the 1961 printed question about the density of positive integers avoiding all prescribed divisors, with the divisor bound at the smaller cutoff and a strict factor-two inequality."
+        },
+        "zh": {
+          "statement": "设 $A$ 是由正整数组成的非空有限集合。对每个正整数 $x$，记 $B(x)$ 为不超过 $x$ 且不被 $A$ 中任何元素整除的正整数个数。\n\n$$\nB(x)=\\#\\{b\\in\\mathbb{Z}_{>0} \\mid b\\le x,\\ \\forall a\\in A,\\ a\\nmid b\\}.\n$$\n\n对每个这样的 $A$，以及任意满足 $m>n$ 且对所有 $a\\in A$ 均有 $a\\le n$ 的正整数 $m,n$，下列严格不等式是否总成立？\n\n$$\n\\frac{B(m)}{m}<2\\,\\frac{B(n)}{n}\n$$",
+          "title": "不被任何指定数整除的整数占比能否翻倍？",
+          "value": "形式化命题保留了 1961 年印本对不被任何给定数整除的正整数占比的提问。每个给定数至多等于较小的截点，二倍上界采用严格不等式。"
+        }
+      }
+    }
+  }
 }
